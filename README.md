@@ -1,12 +1,11 @@
-## Olá! Bruna 👋
+## Olá! Sou a Bruna 👋
 
-🚀 Profissional em transição de carreira para Quality Assurance (QA), com foco em qualidade de software e automação de testes.
+Profissional de Quality Assurance (QA) com foco em qualidade de software e automação de testes.
 
-🧪 Desenvolvo projetos práticos utilizando Cypress e Postman, aplicando testes funcionais, cenários positivos e negativos, validação de APIs e automação de testes.
+Desenvolvo projetos práticos utilizando Cypress e Postman, aplicando testes funcionais, cenários positivos e negativos, validação de APIs e automação de testes.
 
-📚 Estou em constante aprendizado, aprimorando minhas habilidades em testes de software, automação e boas práticas de qualidade.
+Em constante aprendizado, aprimorando minhas habilidades em testes de software, automação e boas práticas de qualidade.
 
-🎯 **Objetivo:** atuar como QA, contribuindo para a entrega de softwares confiáveis e de qualidade, enquanto evoluo continuamente em automação de testes e engenharia de software.
 
 ##  Tecnologias
 <div style="display: inline-block"><br/> 
