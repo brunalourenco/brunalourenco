@@ -26,7 +26,6 @@ Estou em constante evolução, aprimorando minhas habilidades em automação de 
   <br>
   <img align="center" widht=30 height= 25  src="https://img.shields.io/badge/JavaScript-323330?style=flat&logo=javascript&logoColor=F7DF1E"/>
     <img align="center" widht=30 height= 25  src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54"/>
-   <img align="center"  widht=30 height= 25  src="https://img.shields.io/badge/Cypress-17202C?logo=cypress&logoColor=white"/>  
    <img align="center" widht=30 height= 25  src="https://img.shields.io/badge/HTML-e34c26?style=flat&logo=html5&logoColor=white"/>
   <img align="center" widht=30 height= 25  src="https://img.shields.io/badge/CSS-563d7c?&style=flat&logo=css3&logoColor=white"/> 
   <img align="center" widht=30 height= 20  src="https://img.shields.io/badge/Microsoft_SQL_Server-CC2927"/>   
